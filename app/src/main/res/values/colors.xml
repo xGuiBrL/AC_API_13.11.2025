@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Azules oscuros principales -->
+    <color name="blue_dark_primary">#0A1929</color>
+    <color name="blue_dark_secondary">#132F4C</color>
+    <color name="blue_medium">#1E4976</color>
+    <color name="blue_card">#1A3A5C</color>
+    <color name="blue_accent">#2E5C8A</color>
+
+    <!-- Azules para detalles -->
+    <color name="blue_light">#4A90E2</color>
+    <color name="blue_sky">#64B5F6</color>
+    <color name="blue_bright">#42A5F5</color>
+
+    <!-- Colores base -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="gray_light">#B0BEC5</color>
+    <color name="gray_medium">#78909C</color>
+
+    <!-- Colores con transparencia -->
+    <color name="blue_overlay">#80132F4C</color>
+    <color name="ripple_blue">#404A90E2</color>
+</resources>

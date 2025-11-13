@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.ac_api_13112025">
+
+    <!-- Permiso para internet (OBLIGATORIO para usar la API FIPE) -->
+    <uses-permission android:name="android.permission.INTERNET"/>
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="FIPE App"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AppCompat.Light.NoActionBar">
+
+        <!-- Pantalla principal -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".activities.MarcasActivity"/>
+        <activity android:name=".activities.ModelosActivity"/>
+        <activity android:name=".activities.AnosActivity"/>
+        <activity android:name=".activities.PrecioActivity"/>
+
+        <activity android:name=".activities.HistorialActivity"/>
+
+        <activity android:name=".activities.EditarRegistroActivity"/>
+        <activity android:name=".activities.CrearRegistroActivity"/>
+        <activity android:name=".activities.MisRegistrosActivity"/>
+
+    </application>
+
+</manifest>
